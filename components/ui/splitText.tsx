@@ -34,7 +34,7 @@ export default function SplitText() {
       </button>
       <Button asChild className="bg-primary m-auto">
         <a
-          href="https://drive.google.com/file/d/1ivScHHvSaeMKEd_IqKFcTYdjXDOyODdo/view?usp=drive_link"
+          href="https://drive.google.com/file/d/1wyNTQW1KbeA1-w7X4fqroC31My7cSN9s/view?usp=drive_link"
           target="_blank"
           className="text-xs md:text-sm">
           

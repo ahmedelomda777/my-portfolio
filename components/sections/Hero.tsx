@@ -1,5 +1,5 @@
 import Image from "next/image";
-import myPhoto from "@/assets/images/my-photo.webp";
+import myPhoto from "@/assets/images/professional-ahmed.png";
 
 import * as motion from "motion/react-client";
 import Separative from "../ui/separative";

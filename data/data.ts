@@ -13,6 +13,18 @@ import kasperImg from "@/assets/images/kasper.png";
 import weatherImg from "@/assets/images/weather.png";
 import shoesImg from "@/assets/images/shoes.png";
 import kudzokaImg from "@/assets/images/kdzoka.png";
+import shadfaImg from "@/assets/images/shadfa.png";
+import vortexImg from "@/assets/images/vortex.png";
+import glowifyImg from "@/assets/images/glowify.png";
+import enayaImg from "@/assets/images/enaya.png";
+import gimznImg from "@/assets/images/gimzn.png";
+import polarImg from "@/assets/images/polar.png";
+import giftsImg from "@/assets/images/gifts.png";
+import kadiImg from "@/assets/images/kadi.png";
+import ezzImg from "@/assets/images/ezz.png";
+import armetajImg from "@/assets/images/armetaj.png";
+import amoushImg from "@/assets/images/amoush.png";
+import baytlyImg from "@/assets/images/baytly.png";
 
 import { CiLocationOn } from "react-icons/ci";
 
@@ -89,13 +101,13 @@ export const skills=[
 ]
 export const projects=[
   {
-    name:"VU platform",
+    name:"vu platform",
     image:vuImg,
     demoHref:"https://vu-platform.vercel.app/",
     githubHref:"https://github.com/ahmedelomda777/Virtual-Interview-Platform",
     langs:["html","css","typescript","react","next.js"],
     description:"An AI-powered virtual interview platform built with Next.js, TypeScript, and Tailwind CSS. Enables companies to post jobs and conduct AI-driven technical interviews with real-time eye & body tracking, while candidates apply, get interviewed, and receive instant AI-generated evaluation reports. Built collaboratively with a full team of frontend, UI/UX, and backend engineers.",
-  }, 
+  },
    {
     name:"Weather",
     image:weatherImg,
@@ -109,8 +121,92 @@ export const projects=[
     image:autoImg,
     demoHref:"https://react-project-amber-eight.vercel.app/",
     githubHref:"https://github.com/ahmedelomda777/React-project",
-    langs:["html","css","javascript","react"],
-    description:"A multi-page business landing site built with React, JavaScript, HTML & CSS. Features client-side routing across dedicated pages, a controlled contact form connected to React state, and EmailJS integration for sending messages directly without a backend, fully optimized for all screen sizes.",
+    langs:["html","css","js","react"],
+    description:"A multi-page business landing site built with React, Js, HTML & CSS. Features client-side routing across dedicated pages, a controlled contact form connected to React state, and EmailJS integration for sending messages directly without a backend, fully optimized for all screen sizes.",
+  }, {
+    name:"shadfa",
+    image:shadfaImg,
+    demoHref:"https://shadfa-sa.com",
+    githubHref:"#",
+    langs:["wordpress","css","js"],
+    description:"E-commerce store build by WordPress with css and js",
+  }, {
+    name:"vortex",
+    image:vortexImg,
+    demoHref:"https://vortex2015.com",
+    githubHref:"#",
+    langs:["wordpress","css","js"],
+    description:"E-commerce store build by WordPress with css and js",
+  }, {
+    name:"glowify",
+    image:glowifyImg,
+    demoHref:"https://glowify-sa.com",
+    githubHref:"#",
+    langs:["wordpress","css","js"],
+    description:"E-commerce store build by WordPress with css and js",
+  }, {
+    name:"enaya",
+    image:enayaImg,
+    demoHref:"https://enaya-hub.com",
+    githubHref:"#",
+    langs:["wordpress","css","js"],
+    description:"E-commerce store build by WordPress with css and js",
+  },{
+    name:"gimzn",
+    image:gimznImg,
+    demoHref:"https://gimzn.com",
+    githubHref:"#",
+    langs:["salla","css","js"],
+    description:"E-commerce store build by Salla with css and js",
+  },{
+    name:"polar bear",
+    image:polarImg,
+    demoHref:"https://polar-bearcoffee.com",
+    githubHref:"#",
+    langs:["salla","css","js"],
+    description:"E-commerce store build by Salla with css and js",
+  },{
+    name:"gifts world",
+    image:giftsImg,
+    demoHref:"https://salla.sa/rkn-algwalat1",
+    githubHref:"#",
+    langs:["salla","css","js"],
+    description:"E-commerce store build by Salla with css and js",
+  },{
+    name:"kadi care",
+    image:kadiImg,
+    demoHref:"https://salla.sa/kadi-care",
+    githubHref:"#",
+    langs:["salla","css","js"],
+    description:"E-commerce store build by Salla with css and js",
+  },{
+    name:"ezz",
+    image:ezzImg,
+    demoHref:"https://salla.sa/a-a_s",
+    githubHref:"#",
+    langs:["salla","css","js"],
+    description:"E-commerce store build by Salla with css and js",
+  },{
+    name:"armetaj",
+    image:armetajImg,
+    demoHref:"https://armetaj.com",
+    githubHref:"#",
+    langs:["zid","css","js"],
+    description:"E-commerce store build by Zid with css and js",
+  },{
+    name:"amoush",
+    image:amoushImg,
+    demoHref:"https://amoush.com",
+    githubHref:"#",
+    langs:["lak","css","js"],
+    description:"E-commerce store build by Lak with css and js",
+  },{
+    name:"baytly",
+    image:baytlyImg,
+    demoHref:"https://theme.lak.sa/a5948e18-eca1-b46d-b1a9-3a20502967d0/Home",
+    githubHref:"#",
+    langs:["lak","css","js"],
+    description:"E-commerce store build by Lak with css and js",
   },
   {
     name:"company portfolio",

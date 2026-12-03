@@ -12,7 +12,7 @@ import {motion} from "motion/react";
 import Image, { StaticImageData } from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-type Project = {
+export type Project = {
   name: string;
   image: StaticImageData;
   demoHref: string;
@@ -66,7 +66,7 @@ export default function ProjectCard({
                Live Demo
              </Link>
            </Button>
-           <Button variant={"link"} className="w-1/2 text-[8px] md:text-xs">
+           <Button disabled={project.githubHref==="#"} variant={"link"} className="w-1/2 text-[8px] md:text-xs">
              <Link target="_blank" href={project.githubHref}>
                Github
              </Link>
