@@ -16,7 +16,7 @@ import type { CarouselApi } from "@/components/ui/carousel";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 export default function Projects() {
-  const tabColor="text-white/60! hover:text-white! data-active:text-white!"
+  const tabColor="text-white/60! hover:text-white! data-active:text-white! text-[10px]! md:text-base!"
   const [api, setApi] = useState<CarouselApi>();
   const [current, setCurrent] = useState(0);
   const count = api?.scrollSnapList().length ?? 0;
@@ -47,7 +47,7 @@ export default function Projects() {
           plugins={[WheelGesturesPlugin()]}
           >
           <Tabs defaultValue="all" className="w-full">
-            <TabsList className="m-auto mt-10 ">
+            <TabsList className="m-auto mt-10">
               <TabsTrigger className={`${tabColor}`} value="all">All</TabsTrigger>    
               <TabsTrigger className={`${tabColor}`} value="react">React</TabsTrigger>
               <TabsTrigger className={`${tabColor}`} value="wordpress">WordPress</TabsTrigger>
